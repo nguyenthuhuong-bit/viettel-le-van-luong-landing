@@ -251,16 +251,6 @@
   .svc-tab .tic svg{width:25px;height:25px;color:var(--red);transition:.2s}
   .svc-tab:hover .tic svg{color:#fff}
   .svc-tab span:last-child{font-size:14px;font-weight:700;color:var(--ink)}
-  /* Hỗ trợ online (Desktop/Tablet): nhãn nhóm nằm trên, 3 ô dịch vụ trải đều hết chiều rộng; icon lớn, chữ 17px, xuống dòng cân */
-  @media(min-width:601px){
-    .svc-row{flex-direction:column;align-items:stretch;gap:16px;padding:20px 24px 24px}
-    .svc-row .g-label{min-width:0}
-    .svc-row .g-btns{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-left:0;width:100%}
-    .svc-tab{min-width:0;min-height:100px;padding:18px 22px;gap:16px;flex-direction:row;justify-content:flex-start;text-align:left}
-    .svc-tab .tic{width:64px;height:64px;border-radius:18px;flex:none}
-    .svc-tab .tic svg{width:32px;height:32px}
-    .svc-tab span:last-child{font-size:17px;line-height:1.35;text-wrap:balance;flex:1;min-width:0}
-  }
   /* Hỗ trợ online — câu hỏi có icon động, bấm sổ danh sách nghiệp vụ */
   .hs-box{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
   .hs-ask{width:100%;display:flex;align-items:center;gap:18px;padding:22px 26px;background:none;border:none;cursor:pointer;font-family:inherit;text-align:left;color:var(--ink)}
