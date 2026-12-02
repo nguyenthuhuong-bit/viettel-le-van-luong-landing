@@ -552,15 +552,16 @@
   .rate .live.closing{color:var(--red);background:#f2f2f2}.rate .live.closing i{background:var(--red)}
   .rate .live.paused{color:#000;background:#f2f2f2}.rate .live.paused i{background:var(--red);animation:none}
   .rate .live.closed{color:#52525b;background:#eee}.rate .live.closed i{background:#9ca3af;animation:none}
+  .rate .live.stopped{color:#52525b;background:#eee}.rate .live.stopped i{background:#6b7280;animation:none}
   .st-notice,.st-banner{border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.45;font-weight:600;margin:0 0 14px;max-width:470px;display:flex;gap:9px;align-items:flex-start;color:var(--ink)}
   .st-notice[hidden],.st-banner[hidden]{display:none}
   .st-notice.closing,.st-banner.closing{background:#fff;border:1px solid var(--red)}
   .st-notice.paused,.st-banner.paused{background:#f5f5f5;border:1px solid var(--red);border-left-width:4px}
-  .st-notice.closed,.st-banner.closed{background:#f5f5f5;border:1px solid #d4d4d8;color:#3f3f46}
+  .st-notice.closed,.st-banner.closed,.st-notice.stopped,.st-banner.stopped{background:#f5f5f5;border:1px solid #d4d4d8;color:#3f3f46}
   .st-banner{max-width:none;margin:0 0 12px;font-size:12.5px}
   .bcard .bh .open-now.closing{color:var(--red);background:#f2f2f2}
   .bcard .bh .open-now.paused{color:#000;background:#f2f2f2}
-  .bcard .bh .open-now.closed{color:#52525b;background:#eee}
+  .bcard .bh .open-now.stopped,.bcard .bh .open-now.closed{color:#52525b;background:#eee}
   .hero-award p{margin:0 0 3px}.hero-award p.ha-2{margin-bottom:0}
   /* Cột trái hero: mọi khối cùng chiều rộng, căn thẳng 2 đầu */
   .hero .addr{max-width:none}
@@ -1011,7 +1012,7 @@
           <div class="near" data-d="Viettel 1172 Đường Láng Hà Nội"><span class="no">02</span><div class="ni"><div class="top"><h4>CHTT 1172 Đường Láng</h4><span class="dist">~2,3 km</span></div><div class="a">Số 1172 đường Láng, Phường Láng, Đống Đa</div><div class="meta"><span class="open">Đang mở · 08:00–20:00</span><span class="wait">~7 phút chờ</span><a class="tel" href="tel:02462666668" onclick="event.stopPropagation()">024 6266 6668</a></div></div><a class="go" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Viettel+1172+Đường+Láng+Hà+Nội" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           <div class="near" data-d="Viettel 10 Nguyễn Phong Sắc Cầu Giấy Hà Nội"><span class="no">03</span><div class="ni"><div class="top"><h4>CHTT Nguyễn Phong Sắc</h4><span class="dist">~3,4 km</span></div><div class="a">Số 10 Nguyễn Phong Sắc, Cầu Giấy</div><div class="meta"><span class="open">Đang mở · 08:00–20:00</span><span class="wait">~5 phút chờ</span><a class="tel" href="tel:02462697073" onclick="event.stopPropagation()">024 6269 7073</a></div></div><a class="go" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Viettel+10+Nguyễn+Phong+Sắc+Hà+Nội" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           <div class="near" data-d="Viettel 41 Mễ Trì Từ Liêm Hà Nội"><span class="no">04</span><div class="ni"><div class="top"><h4>CHTT Mễ Trì</h4><span class="dist">~3,6 km</span></div><div class="a">Số 41 Mễ Trì, Phường Từ Liêm</div><div class="meta"><span class="open">Đang mở · 08:00–20:00</span><span class="wait">~9 phút chờ</span><a class="tel" href="tel:02462777339" onclick="event.stopPropagation()">024 6277 7339</a></div></div><a class="go" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Viettel+41+Mễ+Trì+Hà+Nội" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-          <div class="near" data-d="Viettel 219 Tôn Đức Thắng Đống Đa Hà Nội"><span class="no">05</span><div class="ni"><div class="top"><h4>CHTT Tôn Đức Thắng</h4><span class="dist">~4,0 km</span></div><div class="a">Số 219 Tôn Đức Thắng, Đống Đa</div><div class="meta"><span class="paused">Tạm ngưng</span><a class="tel" href="tel:02462762555" onclick="event.stopPropagation()">024 6276 2555</a></div></div><a class="go" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Viettel+219+Tôn+Đức+Thắng+Hà+Nội" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="near" data-d="Viettel 219 Tôn Đức Thắng Đống Đa Hà Nội"><span class="no">05</span><div class="ni"><div class="top"><h4>CHTT Tôn Đức Thắng</h4><span class="dist">~4,0 km</span></div><div class="a">Số 219 Tôn Đức Thắng, Đống Đa</div><div class="meta"><span class="paused">Tạm ngừng hoạt động</span><a class="tel" href="tel:02462762555" onclick="event.stopPropagation()">024 6276 2555</a></div></div><a class="go" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Viettel+219+Tôn+Đức+Thắng+Hà+Nội" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </div>
       </div>
     </div>
@@ -1373,8 +1374,9 @@
   var q=new URLSearchParams(location.search),st=q.get('status')||'open';
   var M={
     closing:{pill:'Đang mở · Sắp đóng cửa',now:'Sắp đóng cửa',cls:'closing',msg:'Cửa hàng sắp đóng cửa lúc 20:00. Quý khách nên đến sớm hoặc chọn cửa hàng gần đây.',today:null},
-    paused:{pill:'Tạm ngưng',now:'Tạm ngưng',cls:'paused',msg:'Cửa hàng tạm ngưng phục vụ. Dự kiến mở lại lúc 08:00 ngày 03/12/2026. Quý khách vui lòng chọn cửa hàng gần đây.',today:'Tạm ngưng'},
-    closed:{pill:'Đóng cửa',now:'Đóng cửa',cls:'closed',msg:'Cửa hàng hiện đã đóng cửa. Quý khách vui lòng chọn cửa hàng gần đây hoặc dùng Hỗ trợ online.',today:'Đóng cửa'}
+    paused:{pill:'Tạm ngừng hoạt động',now:'Tạm ngừng hoạt động',cls:'paused',msg:'Cửa hàng tạm ngừng hoạt động. Dự kiến hoạt động trở lại vào ngày 03/12/2026. Quý khách vui lòng chọn cửa hàng gần đây.',today:null,nohours:true},
+    closed:{pill:'Đóng cửa',now:'Đóng cửa',cls:'closed',msg:'Cửa hàng hiện đã đóng cửa. Quý khách vui lòng chọn cửa hàng gần đây hoặc dùng Hỗ trợ online.',today:'Đóng cửa'},
+    stopped:{pill:'Ngừng hoạt động',now:'Ngừng hoạt động',cls:'stopped',msg:'Cửa hàng đã ngừng hoạt động. Quý khách vui lòng chọn cửa hàng gần đây hoặc dùng Hỗ trợ online.',today:null,nohours:true}
   };
   if(q.get('type')==='chuq'){var tb=document.getElementById('stType');tb.textContent='Cửa hàng uỷ quyền';tb.classList.add('chuq');
     var gm=document.getElementById('galMain'),gc=document.getElementById('galCap');
@@ -1388,6 +1390,7 @@
     var n=document.getElementById('stNotice');n.className='st-notice '+m.cls;n.textContent=m.msg;n.hidden=false;
     var b=document.getElementById('stBanner');b.className='st-banner '+m.cls;b.textContent=m.msg;b.hidden=false;
     var on=document.getElementById('stOpenNow');on.className='open-now '+m.cls;on.textContent=m.now;
+    if(m.nohours){var ss=document.querySelector('.stat-strip');if(ss)ss.style.display='none';var bc=document.getElementById('stOpenNow').closest('.bcard');if(bc)bc.style.display='none';}
     if(m.today){var t=document.getElementById('stToday');t.querySelector('b').textContent=m.today;var pm=document.getElementById('peakMini');if(pm)pm.style.display='none';}
   }
   var df=document.getElementById('docFilter');

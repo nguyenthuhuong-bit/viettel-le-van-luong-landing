@@ -92,8 +92,8 @@
   <h2 class="section-title" style="margin-top:48px">Các trường hợp hiển thị theo PYC Giai đoạn 1</h2>
   <p class="section-sub">Mô tả các trạng thái và biến thể của mục "Thông tin cửa hàng" (2.3) và "Trước khi bạn tới" (2.6). Các khung bên dưới dùng cùng trang chính ở trên, chỉ khác dữ liệu hiển thị.</p>
 
-  <div class="flow-title">Trường hợp · Trạng thái cửa hàng (Mở cửa / Sắp đóng cửa / Tạm ngưng / Đóng cửa)</div>
-  <p class="flow-sub">Trạng thái do Kinh doanh cấu hình trên CMS, được ưu tiên hơn giờ mở cửa. Trạng thái "Mở cửa" là trang chính ở trên.</p>
+  <div class="flow-title">Trường hợp · Trạng thái cửa hàng (Mở cửa / Sắp đóng cửa / Đóng cửa / Ngừng hoạt động / Tạm ngừng hoạt động)</div>
+  <p class="flow-sub">Trạng thái do Kinh doanh cấu hình trên CMS, được ưu tiên hơn giờ mở cửa. Trạng thái "Mở cửa" là trang chính ở trên. Ở "Ngừng hoạt động" và "Tạm ngừng hoạt động", các ô Ngày/Giờ hoạt động không hiển thị.</p>
   <div class="row">
     <div class="step">
       <div class="step-head"><span class="step-num">a</span><div class="step-title">Sắp đóng cửa<small>còn ≤ 30 phút đến giờ đóng cửa</small></div></div>
@@ -101,14 +101,19 @@
       <div class="step-link"><a href="index.html?status=closing" target="_blank">Mở riêng ↗</a></div>
     </div>
     <div class="step">
-      <div class="step-head"><span class="step-num">b</span><div class="step-title">Tạm ngưng<small>thông báo + thời gian mở lại dự kiến</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?status=paused" title="Tạm ngưng" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?status=paused" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">c</span><div class="step-title">Đóng cửa<small>gợi ý cửa hàng gần đây</small></div></div>
+      <div class="step-head"><span class="step-num">b</span><div class="step-title">Đóng cửa<small>ngoài giờ hoạt động · gợi ý cửa hàng gần đây</small></div></div>
       <div class="sec-frame"><div class="sec-view"><iframe src="index.html?status=closed" title="Đóng cửa" loading="lazy"></iframe></div></div>
       <div class="step-link"><a href="index.html?status=closed" target="_blank">Mở riêng ↗</a></div>
+    </div>
+    <div class="step">
+      <div class="step-head"><span class="step-num">c</span><div class="step-title">Ngừng hoạt động<small>không còn ô Ngày/Giờ hoạt động</small></div></div>
+      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?status=stopped" title="Ngừng hoạt động" loading="lazy"></iframe></div></div>
+      <div class="step-link"><a href="index.html?status=stopped" target="_blank">Mở riêng ↗</a></div>
+    </div>
+    <div class="step">
+      <div class="step-head"><span class="step-num">d</span><div class="step-title">Tạm ngừng hoạt động<small>thông báo + ngày hoạt động lại · không còn ô Ngày/Giờ hoạt động</small></div></div>
+      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?status=paused" title="Tạm ngừng hoạt động" loading="lazy"></iframe></div></div>
+      <div class="step-link"><a href="index.html?status=paused" target="_blank">Mở riêng ↗</a></div>
     </div>
   </div>
 
@@ -116,7 +121,7 @@
   <p class="flow-sub">Khi Loại hình CH trên product catalog là Cửa hàng uỷ quyền (CHUQ), nhãn cạnh trạng thái đổi từ "Cửa hàng trực tiếp" (nền đỏ) sang "Cửa hàng uỷ quyền" (viền đỏ, nền trắng). Các nội dung khác giữ nguyên.</p>
   <div class="row">
     <div class="step">
-      <div class="step-head"><span class="step-num">d</span><div class="step-title">Cửa hàng uỷ quyền<small>nhãn Loại hình CH thay cho "Cửa hàng trực tiếp"</small></div></div>
+      <div class="step-head"><span class="step-num">e</span><div class="step-title">Cửa hàng uỷ quyền<small>nhãn Loại hình CH thay cho "Cửa hàng trực tiếp"</small></div></div>
       <div class="sec-frame"><div class="sec-view"><iframe src="index.html?type=chuq" title="Cửa hàng uỷ quyền" loading="lazy"></iframe></div></div>
       <div class="step-link"><a href="index.html?type=chuq" target="_blank">Mở riêng ↗</a></div>
     </div>
