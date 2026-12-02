@@ -81,7 +81,7 @@
 
   <!-- ============ TRANG CHÍNH ============ -->
   <h2 class="section-title">Trang chính</h2>
-  <p class="section-sub">Toàn bộ landing page hiển thị ở bản desktop (viewport 1280px). Cuộn trong khung để xem đầy đủ các section: hero → thông tin cửa hàng → đặt lịch hẹn → hỗ trợ online → trước khi đến → cửa hàng gần đây → hỗ trợ.</p>
+  <p class="section-sub">Toàn bộ landing page hiển thị ở bản desktop (viewport 1280px). Cuộn trong khung để xem đầy đủ các section: hero → thông tin cửa hàng → hỗ trợ online → trước khi đến → cửa hàng gần đây → hỗ trợ.</p>
   <div class="main-frame">
     <div class="bbar"><i class="r"></i><i class="y"></i><i class="g"></i><span class="url">violet110901-lang.github.io/viettel-le-van-luong-landing/</span></div>
     <div class="main-view"><iframe src="index.html" title="Trang chính desktop" loading="lazy"></iframe></div>
@@ -122,99 +122,6 @@
     </div>
   </div>
 
-  <!-- ============ LUỒNG SECTION ĐẶT LỊCH HẸN ============ -->
-  <h2 class="section-title" style="margin-top:48px">Luồng section Đặt lịch hẹn</h2>
-  <p class="section-sub">Mô tả từng trạng thái của section "Đặt lịch hẹn" trên desktop. Mỗi khung hiển thị cả section (form bên trái + card mật độ khách hàng &amp; giấy tờ cần mang bên phải), mọi thao tác chạy inline trong cùng section, không nhảy URL.</p>
-
-  <!-- Luồng A: Đặt lịch -->
-  <div class="flow-title">Luồng A · Đặt lịch mới → Đổi lịch → Hủy lịch → Đặt lại lịch</div>
-  <p class="flow-sub">Khách chọn nghiệp vụ, ngày giờ, điền tên/SĐT, bấm "Xác nhận đặt lịch" → nhận mã. Từ đây có thể Đổi lịch, Hủy lịch, hoặc sau khi hủy có thể Đặt lịch mới.</p>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">1</span><div class="step-title">Form đặt lịch<small>trạng thái mặc định</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=form&fullsection=1" title="Form đặt lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=form&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">2</span><div class="step-title">Đặt lịch thành công<small>mã mới, 3 nút thao tác</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=success&fullsection=1" title="Đặt thành công" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=success&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">3</span><div class="step-title">Đổi lịch hẹn<small>chọn ngày / giờ mới</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=reschedule&fullsection=1" title="Đổi lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=reschedule&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">4</span><div class="step-title">Đổi lịch thành công<small>lịch mới được ghi nhận</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=reschedule-done&fullsection=1" title="Đổi thành công" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=reschedule-done&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">5</span><div class="step-title">Hủy lịch hẹn<small>xác nhận trước khi hủy</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=cancel&fullsection=1" title="Hủy lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=cancel&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">6</span><div class="step-title">Hủy lịch thành công<small>icon X đỏ · có nút đặt lại</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=cancel-done&fullsection=1" title="Hủy xong" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=cancel-done&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">7</span><div class="step-title">Đặt lại lịch<small>quay về form, nhập lại từ đầu</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=form&fullsection=1" title="Đặt lại lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=form&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <!-- Luồng B: Tra cứu -->
-  <div class="flow-title">Luồng B · Tra cứu lịch hẹn → Có lịch / Không có lịch</div>
-  <p class="flow-sub">Khách bấm nút "Tra cứu lịch hẹn" cạnh tiêu đề → form đặt lịch chuyển sang form tra cứu inline. Nhập mã → nếu có kết quả thì hiện thông tin + 3 nút thao tác (Xác nhận đến, Đổi lịch, Hủy lịch); nếu không có thì hiện 1 dòng chữ đỏ ngay dưới.</p>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">8</span><div class="step-title">Form tra cứu<small>nhập mã / SĐT</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=lookup&fullsection=1" title="Form tra cứu" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=lookup&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">9</span><div class="step-title">Tra cứu có lịch<small>icon lịch đỏ · 3 nút thao tác</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=lookup-found&fullsection=1" title="Tra cứu có lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=lookup-found&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">10</span><div class="step-title">Xác nhận đến — STT<small>nhận số thứ tự inline</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=activate&fullsection=1" title="Số thứ tự" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=activate&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">11</span><div class="step-title">Tra cứu không có lịch<small>1 dòng đỏ ngay dưới nút</small></div></div>
-      <div class="sec-frame"><div class="sec-view"><iframe src="index.html?formstate=lookup-notfound&fullsection=1" title="Tra cứu không lịch" loading="lazy"></iframe></div></div>
-      <div class="step-link"><a href="index.html?formstate=lookup-notfound&fullsection=1" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-</div>
-
-<div class="hint">
-  <b>Cách dùng:</b> mỗi khung "Luồng section Đặt lịch hẹn" hiển thị cả section (form + mật độ khách hàng + giấy tờ cần mang) ở một trạng thái. Bấm <b>Mở riêng ↗</b> để xem riêng từng màn full-size.<br>
-  <b>Pattern URL state:</b> <code>index.html?formstate=XXX&fullsection=1</code>. Các mã state: <code>form</code> · <code>success</code> · <code>reschedule</code> · <code>reschedule-done</code> · <code>cancel</code> · <code>cancel-done</code> · <code>lookup</code> · <code>lookup-notfound</code> · <code>lookup-found</code> · <code>activate</code>.
 </div>
 
 </body>

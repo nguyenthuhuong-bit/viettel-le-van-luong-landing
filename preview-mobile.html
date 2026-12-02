@@ -72,7 +72,7 @@
 
   <!-- ============ TRANG CHÍNH MOBILE ============ -->
   <h2 class="section-title">Trang chính</h2>
-  <p class="section-sub">Landing page bản mobile (viewport ~394px). Cuộn trong khung phone để xem đầy đủ: hero → thông tin cửa hàng → đặt lịch hẹn → hỗ trợ online → trước khi đến → cửa hàng gần đây → hỗ trợ.</p>
+  <p class="section-sub">Landing page bản mobile (viewport ~394px). Cuộn trong khung phone để xem đầy đủ: hero → thông tin cửa hàng → hỗ trợ online → trước khi đến → cửa hàng gần đây → hỗ trợ.</p>
   <div class="main-row">
     <div class="phone"><iframe src="index.html" title="Trang chính mobile" loading="lazy"></iframe></div>
   </div>
@@ -112,88 +112,6 @@
     </div>
   </div>
 
-  <!-- ============ LUỒNG MOBILE ============ -->
-  <h2 class="section-title" style="margin-top:48px">Luồng nghiệp vụ form</h2>
-  <p class="section-sub">Mobile dùng các màn modal/trang riêng thay cho inline desktop: sau khi submit form đặt lịch, khách chuyển sang màn "Đặt lịch thành công"; từ đó có thể Đổi lịch (3 bước), Hủy lịch, hoặc Tra cứu lịch hẹn.</p>
-
-  <!-- Luồng A: Đặt lịch -->
-  <div class="flow-title">Luồng A · Đặt lịch mới → Đổi lịch → Hủy lịch → Đặt lại lịch</div>
-  <p class="flow-sub">Khách đặt lịch thành công nhận mã; vào màn Đổi lịch xem thông tin cũ, bấm "Chọn lịch mới" → chọn ngày giờ mới → xác nhận. Hoặc chọn Hủy lịch thay vì đổi.</p>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">1</span><div class="step-title">Đặt lịch thành công<small>modal-success</small></div></div>
-      <div class="phone"><iframe src="modal-success.html" title="Đặt thành công" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-success.html" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">2</span><div class="step-title">Xem lịch cũ<small>modal-reschedule · step 1</small></div></div>
-      <div class="phone"><iframe src="modal-reschedule.html" title="Xem lịch cũ" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-reschedule.html" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">3</span><div class="step-title">Chọn lịch mới<small>modal-reschedule · step 2</small></div></div>
-      <div class="phone"><iframe src="modal-reschedule.html?preview=form" title="Chọn lịch mới" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-reschedule.html?preview=form" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">4</span><div class="step-title">Đổi lịch thành công<small>modal-reschedule · step 3</small></div></div>
-      <div class="phone"><iframe src="modal-reschedule.html?preview=done" title="Đổi thành công" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-reschedule.html?preview=done" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">5</span><div class="step-title">Hủy lịch thành công<small>modal-cancel</small></div></div>
-      <div class="phone"><iframe src="modal-cancel.html" title="Hủy xong" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-cancel.html" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">6</span><div class="step-title">Đặt lại lịch<small>về trang chính, section form</small></div></div>
-      <div class="phone"><iframe src="index.html#booking" title="Đặt lại lịch" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="index.html#booking" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-  <!-- Luồng B: Tra cứu -->
-  <div class="flow-title">Luồng B · Tra cứu lịch hẹn → Có lịch / Không có lịch</div>
-  <p class="flow-sub">Mobile mở trang tra cứu riêng. Nhập mã → nếu có kết quả hiện card thông tin lịch + 3 nút Xác nhận đến / Đổi lịch / Hủy; nếu không có hiện 1 dòng chữ đỏ ngay dưới nút Tra cứu.</p>
-
-  <div class="row">
-    <div class="step">
-      <div class="step-head"><span class="step-num">7</span><div class="step-title">Form tra cứu<small>tra-cuu · nhập mã</small></div></div>
-      <div class="phone"><iframe src="tra-cuu.html" title="Form tra cứu" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="tra-cuu.html" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">8</span><div class="step-title">Tra cứu có lịch<small>tra-cuu?preview=found</small></div></div>
-      <div class="phone"><iframe src="tra-cuu.html?preview=found" title="Có lịch" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="tra-cuu.html?preview=found" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">9</span><div class="step-title">Xác nhận đến — STT<small>modal-activate</small></div></div>
-      <div class="phone"><iframe src="modal-activate.html" title="Số thứ tự" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="modal-activate.html" target="_blank">Mở riêng ↗</a></div>
-    </div>
-    <div class="arrow">→</div>
-    <div class="step">
-      <div class="step-head"><span class="step-num">10</span><div class="step-title">Tra cứu không có lịch<small>tra-cuu?preview=notfound</small></div></div>
-      <div class="phone"><iframe src="tra-cuu.html?preview=notfound" title="Không có lịch" loading="lazy"></iframe></div>
-      <div class="step-link"><a href="tra-cuu.html?preview=notfound" target="_blank">Mở riêng ↗</a></div>
-    </div>
-  </div>
-
-</div>
-
-<div class="hint">
-  <b>Mobile dùng các màn riêng thay cho inline</b> (vì màn nhỏ không đủ chỗ swap panel như desktop): modal-success, modal-reschedule (3 state qua <code>?preview=form</code> / <code>?preview=done</code>), modal-cancel, tra-cuu (có/không lịch qua <code>?preview=found</code> / <code>?preview=notfound</code>), modal-activate. Bấm <b>Mở riêng ↗</b> để xem từng màn full-size.
 </div>
 
 </body>
