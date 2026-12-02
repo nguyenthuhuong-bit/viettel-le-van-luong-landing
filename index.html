@@ -1243,6 +1243,8 @@
 
   var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(!en.isIntersecting)return;var el=en.target;el.classList.add('show');if(el.querySelectorAll)el.querySelectorAll('[data-count]').forEach(countUp);if(el.matches&&el.matches('[data-count]'))countUp(el);if(el.id==='peak')el.querySelectorAll('.bar').forEach(function(b){b.style.height=b.getAttribute('data-h')+'%'});io.unobserve(el);});},{rootMargin:'0px 0px -8% 0px',threshold:.12});
   document.querySelectorAll('.reveal,[data-count],#peak').forEach(function(el){io.observe(el)});
+  // Dự phòng: khung xem trước/iframe không cuộn thì IntersectionObserver không chạy, các khối phía dưới (FAQ, Bạn cần trợ giúp, chân trang) sẽ bị ẩn. Sau 1,2s hiện toàn bộ.
+  setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('show')})},1200);
   document.querySelectorAll('.hero [data-count]').forEach(countUp);
 
   // ---- Slot badge (đọc data-status từ option đang chọn) ----
